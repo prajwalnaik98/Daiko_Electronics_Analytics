@@ -319,3 +319,9 @@ products.csv ───┘
 - pandas, numpy — data manipulation
 - matplotlib, seaborn — visualization
 - Jupyter Notebook
+## Author
+
+**Prajwal Naik**<br>
+GitHub: https://github.com/prajwalnaik98
+<br>
+LinkedIn: www.linkedin.com/in/prajwal-naik-9362b0327
